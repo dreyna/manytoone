@@ -15,6 +15,7 @@ public class EscuelaServiceImpl implements EscuelaService {
 
     @Override
     public Escuela create(Escuela escuela) {
+
         return escuelaRepository.save(escuela);
     }
 
